@@ -1,2 +1,2 @@
 # liftcat-releases
-LiftCat for Android: APK downloads
+Liftcat for Android: APK downloads
