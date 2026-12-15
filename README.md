@@ -1,2 +1,2 @@
-# repwise-releases
-Repwise for Android: APK downloads
+# liftcat-releases
+LiftCat for Android: APK downloads
